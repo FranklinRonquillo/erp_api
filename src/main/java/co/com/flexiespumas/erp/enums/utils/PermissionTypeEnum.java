@@ -1,0 +1,75 @@
+package co.com.flexiespumas.erp.enums.utils;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+
+@Getter
+@AllArgsConstructor
+public enum PermissionTypeEnum {
+    EMPTY(0L, ""),
+    READ(1L, "read"),
+    CREATE(2L, "create"),
+    UPDATE(3L, "update"),
+    DELETE(4L, "delete"),
+    DOWNLOAD(5L, "download"),
+    ASSIGN_WORK_PERIOD(6L, "assign_work_period"),
+    MENU_ACCESS(7L, "menu_access"),
+    NOTIFICATIONS(8L, "notifications"),
+    ORGANIZATION_CHARTS(9L, "organization_chart"),
+    TAXES(10L, "taxes"),
+    AUTHORIZE(11L, "authorize"),
+    ASSIGN_GROUP(12L, "assign_groups"),
+    CONFIGURATION(13L, "configuration"),
+    ALL_REGISTERS(14L, "all_registers"),
+    SYNCHRONIZE(15L, "synchronize"),
+    EXTRAORDINARY_UPLOAD(16L, "extraordinary_upload"),
+    CANCEL_BONUS(17L, "cancel_bonus"),
+    STOP_BONUS(18L, "stop_bonus"),
+    RELEASE_BONUS(19L, "release_bonus"),
+    ACTIVATE_BONUS(20L, "activate_bonus"),
+    REASSIGN(21L, "reassign"),
+    CHANGE_PERIOD(22L, "change_period"),
+    SEND_NEXT_LEVEL(23L, "send_next_level"),
+    TERMINATION_ANALYST(24L, "termination_analist"),
+    CHANGE_RESPONSIBLE(25L, "change_responsible"),
+    RESTART(26L, "restart"),
+    READ_PMO(27L, "read"),
+    EVENT_REQUESTS_DATE_SOLICITATION(28L, "event_requests_date_solicitation"),
+    EVENT_CLOSE_DATE_SOLICITATION(29L, "event_close_date_solicitation"),
+    EVENT_PRE_PAYROLL_RECEIVED_DATE(30L, "event_pre_payroll_received_date"),
+    EVENT_CLOSE_DATE_PAYROLL_BONUS(31L, "event_close_date_payroll_bonus"),
+    EVENT_APPROVAL_DEADLINE(32L, "event_approval_deadline"),
+    EVENT_END_GENERAL_INCIDENT_CONTROL(33L, "event_end_general_incident_control"),
+    LIST(34L, "list"),
+    DETAIL(35L, "detail"),
+    ASSIGN(36L, "assign"),
+    TERMINATE(37L, "terminate"),
+    SUSPENSION(38L, "suspension"),
+    APPROVED(39L, "approved"),
+    REJECT(40L, "reject"),
+    DELEGATE(41L, "delegate"),
+    ADJUST(42L, "adjust"),
+    STATUS(43L, "status"),
+    HISTORY(44L, "history"),
+    DUPLICATE(45L, "duplicate"),
+    REPORT_SOLICITATION_QUANTITIES(46L, "report_solicitation_quantities"),
+    REPORT_SOLICITATION_DATES(47L, "report_solicitation_dates"),
+    REPORT_SOLICITATION_INACTIVATIONS(48L, "report_solicitation_inactivations"),
+    REPORT_SOLICITATION_ACTIVATIONS(49L, "report_solicitation_activations"),
+    REPORT_SOLICITATION_RECORDS(50L, "report_solicitation_records"),
+    GET_EVENTS(51L, "get_events"),
+    POST_EVENTS(52L, "post_events"),
+    PUT_EVENTS(53L, "put_events"),
+    INTEGRATION_ACCESS(61L, "integration_access"),
+    INTEGRATION_ACCESS_CREATE(62L, "integration_access_create"),
+    INTEGRATION_ACCESS_ID(63L, "integration_access_id"),
+    LOGS(64L, "logs"),
+    DOWNLOAD_INTEGRATIONS(69L, "download_integrations"),
+    DOWNLOAD_ACCESS(70L, "download_access"),
+    DOWNLOAD_NEW_ACCESS(71L, "download_new_access"),
+    DOWNLOAD_LOGS(72L, "download_logs");
+
+    private final Long permTypeId;
+    private final String value;
+
+}

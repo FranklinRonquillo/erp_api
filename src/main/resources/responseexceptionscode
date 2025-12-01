@@ -1,0 +1,297 @@
+--Consultas y Request de Datos--
+
+C01 - Request exception
+C02 - Query Exception
+C03 - Validation Exception
+N01 - NotFound Exception
+
+------NotFound Exception------
+
+N01GNR01 - Id was not found
+N01GNR02 - Name was not found
+N01GNR03 - Code was not found(batcheCode o sku code)
+N01GNR04 - Email was not found
+
+------BadRquestException------
+
+C01MOD01 - Module -->The module name already exist
+C01MOD02 - Module -->The module is not a parent module
+C01MOD03 - Module -->The dependant module was not found
+C01MOD04 - Module -->The module can not depend on itself
+
+C01PIT01 - Personal Id Type --> The PersonalIdType already exist
+
+C01ROL01 - Role -->The role name already exist
+C01ROL02 - Role -->The role cannot be deleted because is a superadmin role
+C01ROL03 - Role -->The role cannot be deleted, it has assigned products
+
+C01PER01 - Permission -->The permissions list cannot be empty
+
+C01PTY01 - Permission Type -->The product type name already exist
+C01PTY02 - Permission Type -->The product type cannot be deleted, it has assigned products
+
+C01USR01 - User -->The email already exist
+C01USR02 - User -->You do not have permissions to update this user
+C01USR03 - User -->The user cannot be deleted because is a superadmin
+C01USR04 - User -->The user cannot be updated by himself
+
+C01UST01 - User Status -->The Userstatus name already exist
+
+C01BRA01 - Brand -->The brand name already exist
+C01BRA02 - Brand -->The brand cannot be deleted, it has assigned users
+C01BRA03 - Brand -->You do not have permissions to update this brand
+
+C01CAT01 - Category -->The category name already exist
+C01CAT02 - Category -->The parent category was not found
+C01CAT03 - Category -->The parent category is not a parent module
+C01CAT04 - Category -->The category cannot be deleted, it has assigned users
+C01CAT05 - Category -->You do not have permissions to update this category
+
+C01PTP01 - Product Type -->The product type name already exist
+
+C01MUN01 - Measure Unit -->The MeasureUnit name already exist
+C01MUN02 - Measure Unit -->The measure unit cannot be deleted, it has assigned users
+C01MUN03 - Measure Unit -->You do not have permissions to update this measure unit
+
+C01PRO01 - Product -->Invalid transaction, the product was not found or is inactive
+C01PRO02 - Product -->The SKU already exist
+C01PRO03 - Product -->The product details already exist
+C01PRO04 - Product -->The product meta cannot be empty or null
+C01PRO05 - Product -->The product meta already exist
+
+C01PST01 - Product Status -->The ProductStatus name already exist
+
+C01TAG01 - Tag -->The tag name already exist
+C01TAG02 - Tag -->The tag cannot be deleted, it has assigned users
+
+C01BAT01 - Batche -->The batche code already exist
+C01BAT02 - Batche -->The expirationDate is not valid date, please verify
+C01BAT03 - Batche -->The batche was not found, verify the batcheCode exist or the product is associated with the batcheCode
+C01BAT04 - Batche -->The batche was not found, verify the batcheId exist or the product is associated with the id
+
+C01CLI01 - Client -->The client name already exist
+C01CLI02 - Client -->The client cannot be deleted, it has assigned a transaction
+
+C01PRV01 - Provider -->The provider name already exist
+C01PRV02 - Provider -->The provider cannot be deleted, it has assigned a transaction
+
+C01PIV01 - Purchase Invoice -->The purchaseInvoice code already exist
+C01PIV02 - Purchase Invoice -->The purchaseInvoice cannot be deleted, it has assigned a transaction
+
+C01SIV01 - Sell Invoice -->The sellInvoice code already exist
+C01SIV02 - Sell Invoice -->The sellInvoice cannot be deleted, it has assigned a transaction
+
+C01TRA01 - Transaction -->The purchase transaction need a providerId and expirationDate
+C01TRA02 - Transaction -->The expirationDate is not valid date, please verify
+C01TRA03 - Transaction -->The purchase transaction need a clientId
+C01TRA04 - Transaction -->Invalid transaction, the quantity requested is less than the quantity of the batche
+C01TRA05 - Transaction -->Invalid transaction, the product is inactive
+C01TRA06 - Transaction -->Invalid transaction, the product is in restock
+C01TRA07 - Transaction -->Insufficient quantity of product
+C01TRA08 - Transaction -->Invalid transaction, the product is out of stock
+C01TRA09 - Transaction -->The transaction was not found verify the transactionId exist or the product is associated with the id
+C01TRA10 - Transaction -->Batches do not contain enough inventory to satisfy the order
+
+C01TST01 - Transaction Status -->The transactionStatus name already exist
+C01TST02 - Transaction Status -->The transactionStatus cannot be deleted, it has assigned a transaction
+
+C01TTY01 - Transaction Type -->The transactionType name already exist
+C01TTY02 - Transaction Type -->The transactionType cannot be deleted, it has assigned a transaction
+
+C01FOR01 - Formula -->The formula name already exist
+C01FOR02 - Formula -->The list of product to be manufactured cannot be empty
+C01FOR03 - Formula -->The quantity must be greater than 0
+C01FOR04 - Formula -->The productId cannot be repeated and can only have one type of manufacturedProductType
+C01FOR05 - Formula -->The formula requires at least one type of primary product
+C01FOR06 - Formula -->The formula already contains assigned steps
+C01FOR07 - Formula -->The steps cannot be empty
+C01FOR08 - Formula -->The manufactured productId already exist
+C01FOR09 - Formula -->Invalid quantity for manufactured product, must be greater than 0
+C01FOR10 - Formula -->The formula does not contains assigned steps
+C01FOR11 - Formula -->The formula requires at least one formula step
+
+C01FST01 - Formula Status -->The formula status name already exist
+C01FST02 - Formula Status -->The formula status cannot be deleted, it has assigned formula
+
+C01FSTPA01 - Formula Step Product Alternative -->The formula step product alternative already exist
+C01FSTPA02 - Formula Step Product Alternative -->Invalid quantity for formula step product alternative, must be greater than 0
+C01FSTPA03 - Formula Step Product Alternative -->The step product alternative cannot be the same as the one to be manufactured or step product manufactured
+
+C01FSTP01 - Formula Step Product -->The formula step product already exist
+C01FSTP02 - Formula Step Product -->Invalid quantity for formula step product, must be greater than 0
+C01FSTP03 - Formula Step Product -->The step product cannot be the same as the one to be manufactured
+
+C01FSR01 - Formula Step Role -->The formula step role already exist
+
+C01FSP01 - Formula Step -->The stepOrder already exist for this formula
+C01FSP02 - Formula Step -->The timeframe must be greater than 0
+C01FSP03 - Formula Step -->The roles allowed cannot be empty
+C01FSP04 - Formula Step -->The product list cannot be empty
+
+C01FSU01 - Formula Step User -->The formula step user already exist
+
+C01MPR01 - Manufactured Product -->The manufactured productId already exist
+C01MPR02 - Manufactured Product -->Invalid quantity for manufactured product, must be greater than 0
+
+C01MPT01 - Manufactured Product Type -->The manufactured product type name already exist
+C01MPT02 - Manufactured Product Type -->The manufactured product type cannot be deleted, it has assigned manufactured product
+
+C01MOSTP01 - Manufacture Order Schedule Type -->The manufacture order schedule type name already exist
+C01MOSTP02 - Manufacture Order Schedule Type -->The manufacture order Schedule Type cannot be deleted, it has assigned manufacture Order Schedules
+
+C01MOTP01 - Manufacture Order Type -->The manufacture order type name already exist
+C01MOTP02 - Manufacture Order Type -->The manufacture order Type cannot be deleted, it has assigned manufacture Orders
+
+C01MOST01 - Manufacture Order Status -->The manufactured product status name already exist
+C01MOST02 - Manufacture Order Status -->The manufacture Order Status cannot be deleted, it has assigned manufacture Orders
+
+C01IVAF01 - Inventory Affection -->The inventory affection name already exist
+C01IVAF02 - Inventory Affection -->The inventory affection cannot be deleted, it has assigned manufacture Orders
+
+C01CFST01 - Cut Formula Status -->The cut formula status name already exist
+
+C01MFTO01 - Manufacture Order -->The manufacture order type is not valid
+C01MFTO02 - Manufacture Order -->The formula has no associated steps or products
+C01MFTO03 - Manufacture Order -->The cut formula has no associated groups or products
+C01MFTO04 - Manufacture Order -->The startDate is not valid date, please verify
+C01MFTO05 - Manufacture Order -->The endDate cannot be less than the initial one, please verify
+C01MFTO06 - Manufacture Order -->Alternative products do not meet the required quantity
+C01MFTO07 - Manufacture Order -->The chain order does not correspond to the parent product
+C01MFTO08 - Manufacture Order -->The quantity to be produced in the chain order does not meet the quantity of product needed
+C01MFTO09 - Manufacture Order -->The manufactureOrder is already in cancelled Status
+C01MFTO10 - Manufacture Order -->The manufactureOrder is already in scheduled Status
+C01MFTO11 - Manufacture Order -->The status of the manufactureOrder does not allow it to be cancelled
+C01MFTO12 - Manufacture Order -->The status of the manufactureOrder does not allow it to be scheduled
+C01MFTO13 - Manufacture Order -->The manufacture order cannot be scheduled, insufficient inventory
+
+
+C01MOPST01 - Manufacture Order Product Status -->The manufacture order product status name already exist
+C01MOPST02 - Manufacture Order Product Status -->The manufacture order product status cannot be deleted, it has assigned manufacture order products
+
+C01MOSH01 - Manufacture Order Schedule -->The end date in manufacture order schedule is required
+
+C01CFRM01 - Cut Formula -->The Cut Formula name already exist
+C01CFRM02 - Cut Formula -->At least one cutting step is required
+C01CFRM03 - Cut Formula -->The meta list is required cannot be empty to verify
+
+C01CFRG01 - Cut Formula Group -->The volume of cuts does not correspond to a valid number of cuts
+
+
+C01WRK01 - Workers -->The manufactureOrder cannot be executed because it is in cancelled status
+C01WRK02 - Workers -->The manufactureOrder cannot be executed, insufficient inventory
+C01WRK03 - Workers -->The status of the manufactureOrder does not allow it to be executed
+C01WRK04 - Workers -->The manufactureOrder is already in this status
+C01WRK05 - Workers -->The status of the manufactureOrder does not allow it to be updated
+C01WRK06 - Workers -->To finalize the manufacturing order, you must have at least one product generated
+C01WRK07 - Workers -->The manufactureOrder cannot be cancelled because it is in Executed status
+C01WRK08 - Workers -->The status of the manufactureOrder does not allow it to be finished
+C01WRK09 - Workers -->The manufactureOrder cannot be paused because it is in Executed status
+C01WRK10 - Workers -->The status of the manufactureOrder does not allow it to be paused
+C01WRK11 - Workers -->The status of the manufactureOrder does not allow it to be cancelled
+C01WRK12 - Workers -->The status of the manufactureOrder does not allow generate transactions
+C01WRK13 - Workers -->To generate transactions you must have completed all steps first
+
+
+
+--------Identificadores de los codigos para cada clase usada---------
+
+C01MOD0X - Module
+C01PER0X - Permission
+C01PTY0X - Permission Type
+C01PIT0X - Personal Id Type
+C01ROL0X - Role
+C01USR0X - User
+C01UST0X - User Status
+C01BRA0X - Brand
+C01CAT0X - Category
+C01MUN0X - Measure Unit
+C01PRO0X - Product
+C01PST0X - Product Status
+C01TAG0X - Tag
+C01BAT0X - Batche
+C01CLI0X - Client
+C01PRV0X - Provider
+C01PIV0X - Purchase Invoice
+C01SIV0X - Sell Invoice
+C01TRA0X - Transaction
+C01TST0X - Transaction Status
+C01TTY0X - Transaction Type
+C01FORXX - Formula
+C01FST0X - Formula Status
+C01FSTPA0X - Formula Step Product Alternative
+C01FSTP0X - Formula Step Product
+C01FSR0X - Formula Step Role
+C01FSP0X - Formula Step
+C01FSU0X - Formula Step User
+C01MPR0X - Manufactured Product
+C01MPT0X - Manufactured Product Type
+C01MOSTP0X - Manufacture Order Schedule Type
+C01MOTP0X - Manufacture Order Type
+C01MOST0X - Manufacture Order Status
+C01INAF0X - Inventory Affection
+C01CFST0X - Cut Formula Status
+C01MFTO0X - Manufacture Order
+C01MOPST0X - Manufacture Order Product Status
+C01MOSH0X - Manufacture Order Schedule
+C01CFRM0X - Cut Formula
+C01CFRG0X - Cut Formula Group
+
+
+
+
+
+-------JWT exceptions-------
+
+J01 - Request exception
+J02 - Invalid token
+
+--InternalServerError--
+I01 - Internal Exception
+
+--Security Exceptions--
+S01 - Security Exception
+
+
+
+-------- RequestParams Definidos En Paginacion ----------
+
+pst - ProductStatus (List<id>)
+ust - UserStatus (List<id>)
+fst - Formula Status(List<id>)
+pty - Product Types(List<id>)
+cfst - Cut Formula Status(List<id>)
+most - Manufacture Order Status(List<id>)
+trst - Transaction Status(List<id>)
+
+prn - Product Name (String)
+usn - User name (String)
+frn - Formula Name (String)
+sk - SKU (String)
+prvct - Provider or Client name (String)
+ltodr - LastOrder product date (String)
+ltsl - Last Sale product date (String)
+dtt - Transaction date (String)
+modt - Manufacture Order date createAt(String)
+moxd - Manufacture Order date execute(String)
+scdt - Manufact Order Schedule date startsAt(String)
+
+ctg - Category (List<id>)
+tg - Tag (List<id>)
+brd - Brands (List<id>)
+bth - Batche (List<id>)
+rid - Role (List<id>)
+tty - TransactionType (List<id>)
+moty - Manufacture Order Type (List<id>)
+
+sz - PageSize int
+pg - PageFrom int
+clm - Colum Name Order
+dir - Order Direction (ASC o DESC)
+
+
+
+
+-------- RequestParams Check Manufacture Order ----------
+motpid - Manufacture Order Type Id (Long(Id))
+fodid - Formula Order Id (Long(Id)) - Id de la formula a ejecutar(corte o normal)
+exec- executions int
